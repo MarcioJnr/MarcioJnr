@@ -1,15 +1,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/topo-escuro.svg">
-  <img src="assets/topo-claro.svg" width="100%" alt="Márcio Júnior, desenvolvedor .NET pleno na FIAP, Grupo Alun">
+  <img src="assets/topo-claro.svg" width="100%" alt="Márcio Júnior, desenvolvedor .NET pleno na FIAP">
 </picture>
 
-Trabalho com C# e .NET no desenvolvimento de sistemas acadêmicos e financeiros. Fora do expediente, crio sites e agendas online para pequenos negócios no [MJ Lab](https://mjlab.com.br).
+Desenvolvo sistemas acadêmicos e financeiros em C# e .NET na FIAP, que faz parte do Grupo Alun. Também tenho o [MJ Lab](https://mjlab.com.br), onde crio sites, landing pages e sistemas sob medida.
 
 [LinkedIn](https://www.linkedin.com/in/marciojuniordev/) · [mjlab.com.br](https://mjlab.com.br) · Fortaleza, CE
 
 ## Experiência
 
-**FIAP, Grupo Alun** · Desenvolvedor .NET pleno · desde novembro de 2025
+**FIAP** · Desenvolvedor .NET pleno · desde novembro de 2025
 
 - APIs e aplicações .NET para processos acadêmicos e financeiros, como declarações, históricos e fluxos de documentos.
 - Integrações entre sistemas, relatórios e serviços Windows, com SQL Server.
